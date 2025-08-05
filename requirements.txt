@@ -1,0 +1,8 @@
+torch
+transformers
+Pillow
+requests
+beautifulsoup4
+PyMuPDF
+tqdm
+streamlit
